@@ -1,6 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         //задание 1
+
         int a = 3000;
         System.out.println("Значене переменной a с типом int равно "+a);
         byte b = 30;
