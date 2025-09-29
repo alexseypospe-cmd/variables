@@ -7,7 +7,7 @@ public class Main {
         System.out.println("Значене переменной b с типом byte равно "+b);
         short c = 300;
         System.out.println("Значене переменной c с типом short равно "+c);
-        long d = 300000;
+        long d = 300000L;
         System.out.println("Значене переменной d с типом long равно "+d);
         float e = 3.14f;
         System.out.println("Значене переменной e с типом float равно "+e);
@@ -17,7 +17,7 @@ public class Main {
         float type = 27.12f;
         long son = 987678965549L;
         double moon = 2.786;
-        var numb = 569;
+        short numb = 569;
         short cool = -159;
         int out = 27897;
         byte good = 67;
